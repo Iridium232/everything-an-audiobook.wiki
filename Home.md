@@ -22,6 +22,14 @@ There are two types of objects in the database. One is the User object. The othe
 
 This object stores users along with their name, username, and password (hashed for security). It is used to authenticate users.
 
+var userSchema = new Schema({
+  name: String,
+  username: {type: String, index: true, unique: true},
+  password_hash: String,
+});
+
+
+
 ###The SavedText Object
 
 This object stores text items according to their user and the name the user gave these texts.
