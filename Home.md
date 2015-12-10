@@ -40,5 +40,5 @@ This app has all the basic funtionality it needs to be useful. But there are way
 - First, it could be improved by allowing users to bookmark where they were and pick up listening in the middle of a chapter.  
 - Second, it could have the option of different voices (male/female, etc)  
 - Third, it could overcome the ~10,000 word max by either using a different text to speech engine or by stringing multiple sound files together. It would also be good to keep users from accidentally creating multiple text-to-speech windows at a time because they talk on top of each other.   
-- Fourth, it would be nice to have better security for the passwords in the database. They are hashed but not salted.
+- Fourth, it would be nice to have a way to recover passwords - preferably through email.
 - Fifth, the home page must be improved to better explain the features of the site and attract attention to it. Users will be far more likely to register when they know what they are getting from this awesome app.
